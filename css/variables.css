@@ -1,0 +1,46 @@
+:root {
+    /* Colors */
+    --color-background: #0B1120;
+    --color-surface: #111C30;
+    --color-card: #1E293B;
+
+    --color-accent: #38BDF8;
+    --color-accent-hover: #7DD3FC;
+
+    --color-text: #E5E7EB;
+    --color-muted: #94A3B8;
+
+    --color-border: rgba(148, 163, 184, 0.16);
+
+    /* Typography */
+    --font-heading: "Manrope", sans-serif;
+    --font-body: "Inter", sans-serif;
+
+    /* Layout */
+    --container-width: 1200px;
+
+    /* Spacing */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+    --space-8: 64px;
+    --space-9: 80px;
+    --space-10: 100px;
+
+    /* Radius */
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 22px;
+    --radius-full: 999px;
+
+    /* Effects */
+    --transition-fast: 180ms ease;
+    --transition-normal: 250ms ease;
+    --transition-slow: 400ms ease;
+
+    --shadow-card: 0 25px 70px rgba(0, 0, 0, 0.25);
+}

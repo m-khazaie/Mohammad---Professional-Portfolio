@@ -1,0 +1,39 @@
+body {
+    background-color: var(--color-background);
+    overflow-x: hidden;
+}
+
+.container {
+    width: min(100% - 48px, var(--container-width));
+    margin-inline: auto;
+}
+
+.section {
+    padding-block: var(--space-10);
+}
+
+.section-heading {
+    max-width: 650px;
+    margin-bottom: var(--space-7);
+}
+
+.section-label {
+    color: var(--color-accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-title {
+    margin-top: var(--space-3);
+    font-size: clamp(30px, 4vw, 42px);
+    letter-spacing: -1.5px;
+}
+
+.section-description {
+    margin-top: var(--space-3);
+    color: var(--color-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
