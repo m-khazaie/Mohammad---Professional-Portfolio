@@ -247,3 +247,127 @@
     color: var(--color-muted);
     font-size: 11px;
 }
+
+/* About Preview */
+
+.about-preview {
+    border-top: 1px solid var(--color-border);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 100px;
+}
+
+.about-content {
+    max-width: 550px;
+}
+
+.about-content .section-heading {
+    margin-bottom: 25px;
+}
+
+.about-description {
+    margin-top: 15px;
+
+    color: var(--color-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.about-details {
+    display: grid;
+    gap: 16px;
+}
+
+.about-detail-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+}
+
+.detail-number {
+    color: var(--color-accent);
+    font-family: var(--font-heading);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.about-detail-card h3 {
+    font-size: 17px;
+}
+
+.about-detail-card p {
+    margin-top: 8px;
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* Skills Overview */
+
+.skills-overview {
+    border-top: 1px solid var(--color-border);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.skill-card {
+    min-height: 270px;
+}
+
+.skill-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.skill-icon {
+    width: 48px;
+    height: 48px;
+
+    display: grid;
+    place-items: center;
+
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    border-radius: var(--radius-md);
+
+    color: var(--color-accent);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.skill-index {
+    color: var(--color-muted);
+    font-size: 12px;
+}
+
+.skill-card h3 {
+    margin-top: 25px;
+    font-size: 19px;
+}
+
+.skill-card > p {
+    margin-top: 10px;
+
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.skills-footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+}
+
+
+/* Footer remains unchanged */

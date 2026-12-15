@@ -90,3 +90,59 @@
         animation-duration: 0.01ms !important;
     }
 }
+
+@media (max-width: 950px) {
+
+    .about-grid {
+        gap: 50px;
+    }
+
+    .skills-grid {
+        gap: 16px;
+    }
+
+}
+
+
+@media (max-width: 720px) {
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-content {
+        max-width: 100%;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-card {
+        min-height: auto;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .section {
+        padding-block: 65px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .about-detail-card {
+        gap: 15px;
+        padding: 22px;
+    }
+
+    .skill-card {
+        padding: 23px;
+    }
+
+}
