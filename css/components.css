@@ -130,3 +130,46 @@
     font-size: 11px;
     font-weight: 600;
 }
+
+/* Project Tags */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tags li {
+    padding: 6px 11px;
+
+    background: rgba(56, 189, 248, 0.08);
+    border: 1px solid rgba(56, 189, 248, 0.15);
+    border-radius: var(--radius-full);
+
+    color: var(--color-accent);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+
+/* Project Link */
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    color: var(--color-text);
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: color var(--transition-normal);
+}
+
+.project-link:hover {
+    color: var(--color-accent);
+}
+
+.project-link span {
+    color: var(--color-accent);
+}
