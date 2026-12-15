@@ -199,3 +199,76 @@
     }
 
 }
+
+/* ========================================
+   EDUCATION & EXPERIENCE RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+
+    .education-card {
+        grid-template-columns: 48px 1fr;
+        gap: 18px;
+        padding: 24px;
+    }
+
+    .education-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 0.8rem;
+    }
+
+    .education-number {
+        display: none;
+    }
+
+    .education-content h3 {
+        font-size: 1.25rem;
+    }
+
+    .experience-item {
+        grid-template-columns: 16px 1fr;
+        gap: 14px;
+    }
+
+    .experience-card {
+        padding: 22px;
+    }
+
+    .experience-card h3 {
+        font-size: 1.15rem;
+    }
+
+    .education-footer,
+    .experience-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .education-card {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .education-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .experience-card {
+        padding: 18px;
+    }
+
+    .experience-card-top {
+        align-items: flex-start;
+    }
+
+    .experience-category {
+        max-width: 80%;
+        line-height: 1.6;
+    }
+}
