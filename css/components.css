@@ -219,3 +219,49 @@
     font-size: 0.7rem;
     letter-spacing: 0.08em;
 }
+
+/* ========================================
+   CERTIFICATES COMPONENTS
+======================================== */
+
+.certificate-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 12px;
+    color: var(--color-accent);
+    background: rgba(56, 189, 248, 0.10);
+    border: 1px solid rgba(56, 189, 248, 0.20);
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.certificates-note {
+    color: var(--color-muted);
+    font-size: 0.8rem;
+}
+
+
+/* ========================================
+   CONTACT COMPONENTS
+======================================== */
+
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.contact-side-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    color: var(--color-accent);
+    background: rgba(56, 189, 248, 0.10);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 20px;
+    font-size: 2rem;
+    font-weight: 800;
+}

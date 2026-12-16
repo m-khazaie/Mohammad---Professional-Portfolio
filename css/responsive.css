@@ -272,3 +272,77 @@
         line-height: 1.6;
     }
 }
+
+/* ========================================
+   CERTIFICATES & CONTACT RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+
+    .certificate-card {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 24px;
+    }
+
+    .certificate-visual {
+        min-height: 140px;
+    }
+
+    .certificate-index {
+        display: none;
+    }
+
+    .certificates-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contact-card {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 36px;
+    }
+
+    .contact-side {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .contact-content h2 {
+        font-size: 2rem;
+    }
+
+    .contact-preview {
+        padding-bottom: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .certificate-card {
+        padding: 18px;
+    }
+
+    .certificate-content h3 {
+        font-size: 1.15rem;
+    }
+
+    .contact-card {
+        padding: 24px 20px;
+    }
+
+    .contact-content h2 {
+        font-size: 1.7rem;
+    }
+
+    .contact-actions {
+        flex-direction: column;
+    }
+
+    .contact-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
