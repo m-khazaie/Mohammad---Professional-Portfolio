@@ -346,3 +346,56 @@
         justify-content: center;
     }
 }
+
+/* ========================================
+   DESIGN SYSTEM RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+
+    :root {
+        --section-spacing: 72px;
+    }
+
+    html {
+        scroll-padding-top: 80px;
+    }
+
+    [id] {
+        scroll-margin-top: 80px;
+    }
+
+    .btn {
+        min-height: 44px;
+        padding: 11px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    :root {
+        --section-spacing: 60px;
+    }
+
+    .section-eyebrow {
+        font-size: 0.68rem;
+    }
+
+    .text-link {
+        font-size: 0.85rem;
+    }
+}
+
+/* Respect User Motion Preferences */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
