@@ -544,3 +544,126 @@
         margin: -15px auto;
     }
 }
+
+/* ========================================
+   SKILLS PAGE RESPONSIVE
+======================================== */
+
+@media (max-width: 992px) {
+
+    .skills-hero > .container {
+        gap: 20px;
+    }
+
+    .skills-hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .learning-mindset-card {
+        grid-template-columns: 1fr 180px;
+        gap: 25px;
+        padding: 40px;
+    }
+
+    .learning-mindset-visual {
+        transform: scale(0.85);
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .skills-hero {
+        padding: 70px 0;
+    }
+
+    .skills-hero > .container {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .skills-hero-visual {
+        min-height: 320px;
+    }
+
+    .skill-category {
+        margin-top: 55px;
+    }
+
+    .detailed-skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-mindset-card {
+        grid-template-columns: 1fr;
+        padding: 35px;
+    }
+
+    .learning-mindset-visual {
+        margin: 0 auto;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .skills-hero-content h1 {
+        font-size: 2.3rem;
+    }
+
+    .skills-hero-content p {
+        font-size: 0.92rem;
+    }
+
+    .skills-hero-visual {
+        min-height: 290px;
+        transform: scale(0.85);
+    }
+
+    .skill-category-heading {
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .skill-category-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .skill-category-heading h3 {
+        font-size: 1.15rem;
+    }
+
+    .detailed-skill-card {
+        padding: 21px;
+    }
+
+    .detailed-skill-top {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .tool-item {
+        padding: 18px;
+    }
+
+    .learning-mindset-card {
+        padding: 25px 20px;
+    }
+
+    .learning-mindset-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .learning-mindset-visual {
+        transform: scale(0.8);
+        margin: -15px auto;
+    }
+}
